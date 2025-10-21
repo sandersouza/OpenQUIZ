@@ -10,12 +10,12 @@ import os
 import aioredis
 
 # Catch environment variables
-BEARER_TOKEN = os.getenv("bearier_token")
+BEARER_TOKEN = os.getenv("bearer_token")
 rate_limit_times = int(os.getenv("rate_limit_times", "5"))
 rate_limit_seconds = int(os.getenv("rate_limit_seconds", "60"))
 
 if not BEARER_TOKEN:
-    raise ValueError("A variável de ambiente BEARIER_TOKEN não está definida.")
+    raise ValueError("A variável de ambiente BEARER_TOKEN não está definida.")
 
 app = FastAPI(
     title="OpenQUIZ",

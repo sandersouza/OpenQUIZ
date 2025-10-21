@@ -1,0 +1,117 @@
+# ======================================
+# Python
+# ======================================
+# Ambientes virtuais
+venv/
+.env
+.env/
+.env.local
+.env.development
+.env.production
+.env.staging
+.env.test
+.env.uat
+.env.*.local
+.env.*.development
+.env.*.production
+.env.*.staging
+.env.*.test
+.env.*.uat
+.env.schema
+.venv/
+env/
+ENV/
+pyvenv/
+virtualenv/
+virtualenvs/
+.Python
+pip-wheel-metadata/
+build/
+dist/
+*.egg-info/
+
+# Arquivos compilados do Python
+__pycache__/
+*.py[cod]
+*.so
+*.pyd
+*.pyo
+.Python
+
+# Cache do pytest / tox
+.pytest_cache/
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+testmon_data/
+
+# Cache do mypy
+.mypy_cache/
+
+# ======================================
+# Configurações de IDE
+# ======================================
+# VS Code
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# PyCharm
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Sublime Text
+*.sublime-workspace
+*.sublime-project
+
+# ======================================
+# Sistema Operacional
+# ======================================
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+.AppleDB
+.AppleDesktop
+Network Trash Folder
+Temporary Items
+.apdisk
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.cab
+*.msi
+*.msix
+*.msm
+*.msp
+*.lnk
+
+# Linux
+*~
+
+# ======================================
+# Logs e temporários
+# ======================================
+*.log
+*.sqlite
+*.sqlite3
+*.db
+*.dump
+*.swp
+*.swo
